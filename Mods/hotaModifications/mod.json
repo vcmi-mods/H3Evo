@@ -1,4 +1,12 @@
 {
+	"softDepends" : [
+		"hota.heroes",
+		"hota.interference",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.lessrandomstart",
+		"hota.gamebalance.objects"
+	],
 	"name" : "Modifications to HotA",
 	"description" : "Various changes to HotA, mainly balance but not only",
 	"modType" : "Mechanics",

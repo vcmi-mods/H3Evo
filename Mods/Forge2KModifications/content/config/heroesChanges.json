@@ -19,6 +19,11 @@
 				"max" : 3
 			}
 		],
+		"texts" : {
+			"specialty" : {
+				"description" : "Receives a 5% per level bonus to Armorer skill percentage."
+			}
+		},
 		"specialty" : {
 			"bonuses" : {
 				"armorer" : {
@@ -362,7 +367,7 @@
 			"specialty" :
 			{
 				"name" : "Mysticism",
-				"description" : "{Mysticism}\r\n\r\nReceives a 5% per level bonus to Mysticism skill percentage.",
+				"description" : "{Mysticism}\r\n\r\nReceives a 10% per level bonus to Mysticism skill.",
 				"tooltip" : "Secondary Skill Bonus: Mysticism"
 			}
 		}

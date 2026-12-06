@@ -1,86 +1,86 @@
 {
 	"hota.artifacts:diplomatsCloak" : {
 		"fusedComponents" : true,
-		"bonuses" : [
-			{
+		"bonuses#override" : {
+			"surrenderDiscount" : {
 				"type" : "SURRENDER_DISCOUNT",
 				"val" : 30,
 				"valueType" : "BASE_NUMBER"
 			}
-		]
+		}
 	},
 	"hota.artifacts:goldenGoose" : {
 		"fusedComponents" : true,
-		"bonuses" : [
-			{
+		"bonuses#override" : {
+			"gold" : {
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.gold",
 				"valueType" : "BASE_NUMBER",
 				"val" : 7000
 			}
-		]
+		}
 	},
 	"hota.artifacts:ironfistOfTheOgre" : {
 		"fusedComponents" : true,
-		"bonuses" : [
-			{
+		"bonuses#override" : {
+			"attack" : {
 				"type" : "PRIMARY_SKILL",
 				"subtype" : "primarySkill.attack",
 				"val" : 5,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"defence" : {
 				"type" : "PRIMARY_SKILL",
 				"subtype" : "primarySkill.defence",
 				"val" : 5,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"spellpower" : {
 				"type" : "PRIMARY_SKILL",
 				"subtype" : "primarySkill.spellpower",
 				"val" : 4,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"knowledge" : {
 				"type" : "PRIMARY_SKILL",
 				"subtype" : "primarySkill.knowledge",
 				"val" : 4,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"spell1" : {
 				"type" : "OPENING_BATTLE_SPELL",
 				"subtype" : "spell.haste",
 				"val" : 50,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"spell2" : {
 				"type" : "OPENING_BATTLE_SPELL",
 				"subtype" : "spell.bloodlust",
 				"val" : 50,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"spell4" : {
 				"type" : "OPENING_BATTLE_SPELL",
 				"subtype" : "spell.counterstrike",
 				"val" : 50,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"spell3" : {
 				"type" : "OPENING_BATTLE_SPELL",
 				"subtype" : "spell.fireShield",
 				"val" : 50,
 				"valueType" : "BASE_NUMBER"
 			}
-		]
+		}
 	},
 	"hota.artifacts:pendantOfReflection" : {
 		"fusedComponents" : true,
-		"bonuses" : [
-			{
+		"bonuses#override" : {
+			"magicResistance" : {
 				"type" : "MAGIC_RESISTANCE",
 				"val" : 50,
 				"valueType" : "BASE_NUMBER"
 			}
-		]
+		}
 	}
 }

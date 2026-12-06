@@ -1,8 +1,8 @@
 {
 	"core:bowOfTheSharpshooter" : {
 		"fusedComponents" : true,
-		"bonuses" : [
-			{
+		"bonuses#override" : {
+			"archery" : {
 				"type" : "PERCENTAGE_DAMAGE_BOOST",
 				"subtype" : "damageTypeRanged",
 				"val" : 30,
@@ -10,105 +10,107 @@
 				"limiters" : [
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [
-							"PERCENTAGE_DAMAGE_BOOST",
-							"damageTypeRanged",
-							{
-								"type" : "SECONDARY_SKILL",
-								"id" : "secondarySkill.archery"
-							}
-						]
+						"bonusType" : "PERCENTAGE_DAMAGE_BOOST",
+						"bonusSubtype" : "damageTypeRanged",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "archery"
 					}
 				]
 			},
-			{
+			"freeShooting" : {
 				"type" : "FREE_SHOOTING",
 				"val" : 0,
 				"valueType" : "ADDITIVE_VALUE",
-				"limiters" : ["SHOOTER_ONLY"]
+				"limiters" : [
+					"SHOOTER_ONLY"
+				]
 			},
-			{
+			"noDistancePenalty" : {
 				"type" : "NO_DISTANCE_PENALTY",
 				"val" : 0,
 				"valueType" : "ADDITIVE_VALUE",
-				"limiters" : ["SHOOTER_ONLY"]
+				"limiters" : [
+					"SHOOTER_ONLY"
+				]
 			},
-			{
+			"noWallPenalty" : {
 				"type" : "NO_WALL_PENALTY",
 				"val" : 0,
 				"valueType" : "ADDITIVE_VALUE",
-				"limiters" : ["SHOOTER_ONLY"]
+				"limiters" : [
+					"SHOOTER_ONLY"
+				]
 			}
-		]
+		}
 	},
 	"core:cloakOfTheUndeadKing" : {
 		"fusedComponents" : true,
-		 "bonuses" : [
-			{
+		"bonuses#override" : {
+			"necromancy" : {
 				"type" : "UNDEAD_RAISE_PERCENTAGE",
 				"val" : 30,
 				"valueType" : "ADDITIVE_VALUE"
 			},
-			{
+			"skeleton" : {
 				"type" : "IMPROVED_NECROMANCY",
 				"subtype" : "creature.skeleton",
 				"addInfo" : 0
 			},
-			{
+			"walkingDead" : {
 				"type" : "IMPROVED_NECROMANCY",
 				"subtype" : "creature.walkingDead",
 				"addInfo" : 1
 			},
-			{
+			"wight" : {
 				"type" : "IMPROVED_NECROMANCY",
 				"subtype" : "creature.wight",
 				"addInfo" : 2
 			},
-			{
+			"lich" : {
 				"type" : "IMPROVED_NECROMANCY",
 				"subtype" : "creature.lich",
 				"addInfo" : 3
 			}
-		]
+		}
 	},
 	"core:cornucopia" : {
 		"fusedComponents" : true,
-		 "bonuses" : [
-			{
+		"bonuses#override" : {
+			"mercury" : {
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.mercury",
 				"val" : 4,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"sulfur" : {
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.sulfur",
 				"val" : 4,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"crystal" : {
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.crystal",
 				"val" : 4,
 				"valueType" : "BASE_NUMBER"
 			},
-			{
+			"gems" : {
 				"type" : "GENERATE_RESOURCE",
 				"subtype" : "resource.gems",
 				"val" : 4,
 				"valueType" : "BASE_NUMBER"
 			}
-		]
+		}
 	},
 	"core:elixirOfLife" : {
 		"fusedComponents" : true,
-		 "bonuses" : [
-			{
+		"bonuses#override" : {
+			"componentHealth" : {
 				"type" : "STACK_HEALTH",
 				"val" : 4,
 				"valueType" : "ADDITIVE_VALUE"
 			},
-			{
+			"health" : {
 				"type" : "STACK_HEALTH",
 				"val" : 25,
 				"valueType" : "PERCENT_TO_BASE",
@@ -117,23 +119,23 @@
 					"IS_UNDEAD",
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [ "NON_LIVING" ]
+						"bonusType" : "NON_LIVING"
 					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [ "MECHANICAL" ]
+						"bonusType" : "MECHANICAL"
 					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [ "GARGOYLE" ]
+						"bonusType" : "GARGOYLE"
 					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [ "SIEGE_WEAPON" ]
+						"bonusType" : "SIEGE_WEAPON"
 					}
 				]
 			},
-			{
+			"regeneration" : {
 				"type" : "HP_REGENERATION",
 				"val" : 50,
 				"valueType" : "BASE_NUMBER",
@@ -142,82 +144,82 @@
 					"IS_UNDEAD",
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [ "NON_LIVING" ]
+						"bonusType" : "NON_LIVING"
 					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [ "MECHANICAL" ]
+						"bonusType" : "MECHANICAL"
 					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [ "GARGOYLE" ]
+						"bonusType" : "GARGOYLE"
 					},
 					{
 						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"parameters" : [ "SIEGE_WEAPON" ]
+						"bonusType" : "SIEGE_WEAPON"
 					}
 				]
 			}
-		]
+		}
 	},
 	"core:ringOfTheMagi" : {
 		"fusedComponents" : true,
-		 "bonuses" : [
-			{
+		"bonuses#override" : {
+			"duration" : {
 				"type" : "SPELL_DURATION",
 				"val" : 56,
 				"valueType" : "BASE_NUMBER"
 			}
-		]
+		}
 	},
 	"core:statueOfLegion" : {
 		"fusedComponents" : true,
-		 "bonuses" : [
-			{
+		"bonuses#override" : {
+			"growth" : {
 				"type" : "CREATURE_GROWTH_PERCENT",
 				"val" : 50,
-				"propagator": "PLAYER_PROPAGATOR"
+				"propagator" : "PLAYER"
 			},
-			{
+			"growthLevel2" : {
 				"type" : "CREATURE_GROWTH",
 				"subtype" : "creatureLevel2",
 				"val" : 5,
-				"propagator": "VISITED_TOWN_AND_VISITOR"
+				"propagator" : "TOWN_AND_VISITOR"
 			},
-			{
+			"growthLevel3" : {
 				"type" : "CREATURE_GROWTH",
 				"subtype" : "creatureLevel3",
 				"val" : 4,
-				"propagator": "VISITED_TOWN_AND_VISITOR"
+				"propagator" : "TOWN_AND_VISITOR"
 			},
-			{
+			"growthLevel4" : {
 				"type" : "CREATURE_GROWTH",
 				"subtype" : "creatureLevel4",
 				"val" : 3,
-				"propagator": "VISITED_TOWN_AND_VISITOR"
+				"propagator" : "TOWN_AND_VISITOR"
 			},
-			{
+			"growthLevel5" : {
 				"type" : "CREATURE_GROWTH",
 				"subtype" : "creatureLevel5",
 				"val" : 2,
-				"propagator": "VISITED_TOWN_AND_VISITOR"
+				"propagator" : "TOWN_AND_VISITOR"
 			},
-			{
+			"growthLevel6" : {
 				"type" : "CREATURE_GROWTH",
 				"subtype" : "creatureLevel6",
 				"val" : 1,
-				"propagator": "VISITED_TOWN_AND_VISITOR"
+				"propagator" : "TOWN_AND_VISITOR"
 			}
-		]
+		}
 	},
 	"core:wizardsWell" : {
 		"fusedComponents" : true,
-		"bonuses" : [
-			{
-				"type" : "FULL_MANA_REGENERATION",
-				"val" : 0,
+		"bonuses#override" : {
+			"mana" : {
+				"type" : "MANA_PERCENTAGE_REGENERATION",
+				"val" : 100,
 				"valueType" : "BASE_NUMBER"
 			}
-		]
+		}
 	}
 }

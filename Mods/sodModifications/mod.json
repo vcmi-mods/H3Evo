@@ -15,9 +15,16 @@
 		"hota.gamebalance",
 		"tides-of-war.alternative-creatures"
 	],
-	"softDepends" :
-	[
-		"vampires-only-gameplay-enhancements.hotacompatibility"
+	"softDepends" : [
+		"vampires-only-gameplay-enhancements.hotacompatibility",
+		"hota.heroes",
+		"hota.gamebalance.heroes",
+		"hota.gamebalance.startingsarmies",
+		"hota.gamebalance.creatures",
+		"hota.gamebalance.factions",
+		"hota.gamebalance.artifacts",
+		"hota.lessrandomstart",
+		"tides-of-war.hota-building-patch"
 	],
 	"heroes" :
 	[

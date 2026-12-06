@@ -56,10 +56,12 @@
 					"noneOf", 
 					{
 						"type" : "CREATURE_FACTION_LIMITER",
-						"parameters": [ "forge2k" ]
+						"faction" : "forge2k"
 					}
 				],
-				"stacking" : "Forge creatures"
+				"stacking" : "Forge creatures",
+				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
 			}
 		}
 	},
@@ -107,10 +109,12 @@
 					"noneOf",
 					{
 						"type" : "CREATURE_FACTION_LIMITER",
-						"parameters": [ "forge2k" ]
+						"faction" : "forge2k"
 					}
 				],
-				"stacking" : "Forge creatures"
+				"stacking" : "Forge creatures",
+				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
 			"expSlayer" : {
 				"type" : "KING",
@@ -150,10 +154,12 @@
 					"noneOf",
 					{
 						"type" : "CREATURE_FACTION_LIMITER",
-						"parameters": [ "forge2k" ]
+						"faction" : "forge2k"
 					}
 				],
-				"stacking" : "Forge creatures"
+				"stacking" : "Forge creatures",
+				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
+				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
 			},
 			"expSlayer" : { 
 				"type" : "KING",

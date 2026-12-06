@@ -1,4 +1,7 @@
 {
+	"softDepends" : [
+		"hota.gamebalance.artifacts"
+	],
 	"name" : "Fused Artifacts HotA",
 	"description" : "Fused artifacts for Heroes 3 HotA", 
 	"modType" : "Compatibility",

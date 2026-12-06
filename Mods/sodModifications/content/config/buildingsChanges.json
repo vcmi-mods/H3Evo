@@ -107,7 +107,11 @@
 				"dwellingLvl7" : {
 					"requires#override" : [
 						"allOf",
-						[ "dwellingLvl5" ],
+						[
+							"anyOf",
+							[ "dwellingLvl5" ],
+							[ "dwellingLvl5B" ]
+						],
 						[ "dwellingLvl6" ]
 					]
 				}

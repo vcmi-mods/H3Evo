@@ -29,5 +29,35 @@
 	"spells" :
 	[
 		"config/spellsChanges.json"
-	]
+	],
+	"german": {
+		"translations": [
+			"translation/h3evo-specialties/german.json"
+		]
+	},
+	"chinese": {
+		"translations": [
+			"translation/h3evo-specialties/chinese.json"
+		]
+	},
+	"russian": {
+		"translations": [
+			"translation/h3evo-specialties/russian.json"
+		]
+	},
+	"polish": {
+		"translations": [
+			"translation/h3evo-specialties/polish.json"
+		]
+	},
+	"ukrainian": {
+		"translations": [
+			"translation/h3evo-specialties/ukrainian.json"
+		]
+	},
+	"french": {
+		"translations": [
+			"translation/h3evo-specialties/french.json"
+		]
+	}
 }

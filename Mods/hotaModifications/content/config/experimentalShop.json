@@ -9,6 +9,8 @@
 				"rewards" : [
 					{
 						"appearChance" : { "min" : 0, "max" : 30 },
+						"mapDice" : 0,
+						"message" : 34,
 						"guards": [
 							{ "amount": 4, "type" : "steelGolem" },
 							{ "amount": 4, "type" : "steelGolem" },
@@ -20,6 +22,8 @@
 					},
 					{
 						"appearChance" : { "min" : 30, "max" : 60 },
+						"mapDice" : 1,
+						"message" : 34,
 						"guards": [
 							{ "amount": 8, "type" : "steelGolem" },
 							{ "amount": 8, "type" : "steelGolem" },
@@ -31,6 +35,8 @@
 					},
 					{
 						"appearChance" : { "min" : 60, "max" : 90 },
+						"mapDice" : 2,
+						"message" : 34,
 						"guards": [
 							{ "amount": 12, "type" : "steelGolem" },
 							{ "amount": 12, "type" : "steelGolem" },
@@ -42,6 +48,8 @@
 					},
 					{
 						"appearChance" : { "min" : 90, "max" : 100 },
+						"mapDice" : 3,
+						"message" : 34,
 						"guards": [
 							{ "amount": 16, "type" : "steelGolem" },
 							{ "amount": 16, "type" : "steelGolem" },

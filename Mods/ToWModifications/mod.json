@@ -1,4 +1,9 @@
 {
+	"softDepends" : [
+		"hota.gamebalance.factions",
+		"tides-of-war.hota-building-patch",
+		"tides-of-war.hota-balance-compatibility-patch"
+	],
 	"name" : "Modifications to ToW",
 	"description" : "Various changes to ToW, ony alternate and neutral creatures used.",
 	"modType" : "Mechanics",
@@ -24,7 +29,7 @@
 	[
 		"config/creaturesChanges.json",
 		"config/creaturesDisables.json"
-	],
+	]
 	//"heroes"
 	//[
 	//	"tides-of-war.heroes",
